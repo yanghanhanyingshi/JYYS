@@ -101,7 +101,8 @@ CCTV5体育,http://107.150.60.122/live/cctv5hd.m3u8$LR•IPV4•29『线路14』
 CCTV5体育,http://107.150.60.122/live/cctv5p.m3u8$LR•IPV4•29『线路15』
 CCTV5体育,http://192.151.150.154/live/cctv5hd.m3u8$LR•IPV4•29『线路16』
 CCTV5体育,http://192.151.150.154/live/cctv5p.m3u8$LR•IPV4•29『线路17』
-CCTV5体育,http://173.208.212.130:8181/1080p/cctv5.m3u8$LR•IPV4•29『线路18』
+CCTV5体育,http://198.204.228.26/live/cctv5hd.m3u8$LR•IPV4•29『线路18』
+CCTV5体育,http://198.204.228.26/live/cctv5p.m3u8$LR•IPV4•29『线路19』
 CCTV5+体育赛事,http://bobohome.ignorelist.com:20247/migu?id=641886773$LR•IPV4•29『线路1』
 CCTV5+体育赛事,http://xch819.cn:7788/641886773$LR•IPV4•29『线路2』
 CCTV5+体育赛事,http://mg.cttv.vip/641886773$LR•IPV4•29『线路3』
@@ -132,6 +133,7 @@ CCTV7国防军事,http://38.75.136.137:98/gslb/dsdqca/sswshd.m3u8?auth=test20251
 CCTV7国防军事,http://120.76.248.139/live/bfgd/4200000127.m3u8$LR•IPV4•29『线路9』
 CCTV7国防军事,http://107.150.60.122/live/cctv7hd.m3u8$LR•IPV4•29『线路10』
 CCTV7国防军事,http://192.151.150.154/live/cctv7hd.m3u8$LR•IPV4•29『线路11』
+CCTV7国防军事,http://198.204.228.26/live/cctv7hd.m3u8$LR•IPV4•29『线路12』
 CCTV8电视剧,http://bobohome.ignorelist.com:20247/migu?id=624878356$LR•IPV4•29『线路1』
 CCTV8电视剧,http://xch819.cn:7788/624878356$LR•IPV4•29『线路2』
 CCTV8电视剧,http://mg.cttv.vip/624878356$LR•IPV4•29『线路3』
@@ -164,6 +166,8 @@ CCTV9纪录,http://38.75.136.137:98/gslb/dsdqca/nmgwshd.m3u8?auth=test20251009$L
 CCTV9纪录,http://120.76.248.139/live/bfgd/4200000128.m3u8$LR•IPV4•29『线路10』
 CCTV9纪录,http://107.150.60.122/live/cctv9hd.m3u8$LR•IPV4•29『线路11』
 CCTV9纪录,http://192.151.150.154/live/cctv9hd.m3u8$LR•IPV4•29『线路12』
+CCTV9纪录,http://198.204.228.26/live/cctv9hd.m3u8$LR•IPV4•29『线路13』
+CCTV9纪录,http://173.208.212.130:8181/720p/cctv9.m3u8$LR•IPV4•29『线路14』
 CCTV10科教,http://bobohome.ignorelist.com:20247/migu?id=624878405$LR•IPV4•29『线路1』
 CCTV10科教,http://xch819.cn:7788/624878405$LR•IPV4•29『线路2』
 CCTV10科教,http://mg.cttv.vip/624878405$LR•IPV4•29『线路3』
@@ -176,6 +180,8 @@ CCTV10科教,http://38.75.136.137:98/gslb/dsdqca/nxwshd.m3u8?auth=test20251009$L
 CCTV10科教,http://120.76.248.139/live/bfgd/4200000129.m3u8$LR•IPV4•29『线路10』
 CCTV10科教,http://107.150.60.122/live/cctv10hd.m3u8$LR•IPV4•29『线路11』
 CCTV10科教,http://192.151.150.154/live/cctv10hd.m3u8$LR•IPV4•29『线路12』
+CCTV10科教,http://198.204.228.26/live/cctv10hd.m3u8$LR•IPV4•29『线路13』
+CCTV10科教,http://173.208.212.130:8181/1080p/cctv10.m3u8$LR•IPV4•29『线路14』
 CCTV11戏曲,http://bobohome.ignorelist.com:20247/migu?id=667987558$LR•IPV4•29『线路1』
 CCTV11戏曲,http://xch819.cn:7788/667987558$LR•IPV4•29『线路2』
 CCTV11戏曲,http://mg.cttv.vip/667987558$LR•IPV4•29『线路3』
@@ -188,6 +194,7 @@ CCTV11戏曲,http://38.75.136.137:98/gslb/dsdqca/qhwshd.m3u8?auth=test20251009$L
 CCTV11戏曲,http://120.76.248.139/live/bfgd/4200000130.m3u8$LR•IPV4•29『线路10』
 CCTV11戏曲,http://107.150.60.122/live/cctv11hd.m3u8$LR•IPV4•29『线路11』
 CCTV11戏曲,http://192.151.150.154/live/cctv11hd.m3u8$LR•IPV4•29『线路12』
+CCTV11戏曲,http://198.204.228.26/live/cctv11hd.m3u8$LR•IPV4•29『线路13』
 CCTV12社会与法,http://bobohome.ignorelist.com:20247/migu?id=673168185$LR•IPV4•29『线路1』
 CCTV12社会与法,http://xch819.cn:7788/673168185$LR•IPV4•29『线路2』
 CCTV12社会与法,http://mg.cttv.vip/673168185$LR•IPV4•29『线路3』
@@ -199,6 +206,7 @@ CCTV12社会与法,http://38.75.136.137:98/gslb/dsdqca/xzwshd.m3u8?auth=test2025
 CCTV12社会与法,http://120.76.248.139/live/bfgd/4200000131.m3u8$LR•IPV4•29『线路9』
 CCTV12社会与法,http://107.150.60.122/live/cctv12hd.m3u8$LR•IPV4•29『线路10』
 CCTV12社会与法,http://192.151.150.154/live/cctv12hd.m3u8$LR•IPV4•29『线路11』
+CCTV12社会与法,http://198.204.228.26/live/cctv12hd.m3u8$LR•IPV4•29『线路12』
 CCTV13新闻,https://10.fast.hidns.vip/163189/cctv13/$LR•IPV4•29『线路1』
 CCTV13新闻,http://bobohome.ignorelist.com:20247/migu?id=608807423$LR•IPV4•29『线路2』
 CCTV13新闻,http://xch819.cn:7788/608807423$LR•IPV4•29『线路3』
@@ -212,7 +220,7 @@ CCTV13新闻,http://38.75.136.137:98/gslb/dsdqca/ybwshd.m3u8?auth=test20251009$L
 CCTV13新闻,http://120.76.248.139/live/bfgd/4200000067.m3u8$LR•IPV4•29『线路11』
 CCTV13新闻,http://107.150.60.122/live/cctv13hd.m3u8$LR•IPV4•29『线路12』
 CCTV13新闻,http://192.151.150.154/live/cctv13hd.m3u8$LR•IPV4•29『线路13』
-CCTV13新闻,http://173.208.212.130:8181/720p/cctv13.m3u8$LR•IPV4•29『线路14』
+CCTV13新闻,http://198.204.228.26/live/cctv13hd.m3u8$LR•IPV4•29『线路14』
 CCTV14少儿,http://38.75.136.137:98/gslb/dsdqpub/cctv14hd.m3u8?auth=testpub$LR•IPV4•29『线路1』
 CCTV14少儿,http://120.76.248.139/live/bfgd/4200000132.m3u8$LR•IPV4•29『线路2』
 CCTV14少儿,http://107.150.60.122/live/cctv14hd.m3u8$LR•IPV4•29『线路3』
@@ -279,6 +287,7 @@ CCTV17农业农村,http://sagrad.org:8181/3m1080p/cctv17.m3u8$LR•IPV4•29『�
 河北卫视,http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub$LR•IPV4•29『线路5』
 河北卫视,http://120.76.248.139/live/bfgd/4200000108.m3u8$LR•IPV4•29『线路6』
 河北卫视,http://107.150.60.122/live/hewshd.m3u8$LR•IPV4•29『线路7』
+河北卫视,http://198.204.228.26/live/hewshd.m3u8$LR•IPV4•29『线路8』
 山西卫视,http://38.75.136.137:98/gslb/dsdqpub/sxwshd.m3u8?auth=testpub$LR•IPV4•29『线路1』
 山西卫视,http://120.76.248.139/live/bfgd/4200000109.m3u8$LR•IPV4•29『线路2』
 山西卫视,http://107.150.60.122/live/sxwshd.m3u8$LR•IPV4•29『线路3』
@@ -311,7 +320,8 @@ CCTV17农业农村,http://sagrad.org:8181/3m1080p/cctv17.m3u8$LR•IPV4•29『�
 吉林卫视,http://38.75.136.137:98/gslb/dsdqpub/jlwshd.m3u8?auth=testpub$LR•IPV4•29『线路5』
 吉林卫视,http://120.76.248.139/live/bfgd/4200000097.m3u8$LR•IPV4•29『线路6』
 吉林卫视,http://107.150.60.122/live/jlwshd.m3u8$LR•IPV4•29『线路7』
-吉林卫视,http://by4.nty.tv189.cn/live/tm-ysjlws-4000k.m3u8$LR•IPV4•29『线路8』
+吉林卫视,http://198.204.228.26/live/jlwshd.m3u8$LR•IPV4•29『线路8』
+吉林卫视,http://by4.nty.tv189.cn/live/tm-ysjlws-4000k.m3u8$LR•IPV4•29『线路9』
 黑龙江卫视,http://bobohome.ignorelist.com:20247/migu?id=738906901$LR•IPV4•29『线路1』
 黑龙江卫视,http://xch819.cn:7788/738906901$LR•IPV4•29『线路2』
 黑龙江卫视,http://mg.cttv.vip/738906901$LR•IPV4•29『线路3』
@@ -319,8 +329,8 @@ CCTV17农业农村,http://sagrad.org:8181/3m1080p/cctv17.m3u8$LR•IPV4•29『�
 黑龙江卫视,http://38.75.136.137:98/gslb/dsdqpub/hljwshd.m3u8?auth=testpub$LR•IPV4•29『线路5』
 黑龙江卫视,http://120.76.248.139/live/bfgd/4200000095.m3u8$LR•IPV4•29『线路6』
 黑龙江卫视,http://107.150.60.122/live/hljwshd.m3u8$LR•IPV4•29『线路7』
-黑龙江卫视,http://192.151.150.154/live/hljwshd.m3u8$LR•IPV4•29『线路8』
-黑龙江卫视,http://198.204.228.26/live/hljwshd.m3u8$LR•IPV4•29『线路9』
+黑龙江卫视,http://198.204.228.26/live/hljwshd.m3u8$LR•IPV4•29『线路8』
+黑龙江卫视,http://sagrad.org:8181/3m1080p/hljws.m3u8$LR•IPV4•29『线路9』
 东方卫视,https://bp-resource-dfl.bestv.cn/148/3/video.m3u8$LR•IPV4•29『线路1』
 东方卫视,http://nn.7x9d.cn/91tv1.php?e=dfws4k$LR•IPV4•29『线路2』
 东方卫视,http://bobohome.ignorelist.com:20247/migu?id=651632648$LR•IPV4•29『线路3』
@@ -397,7 +407,7 @@ CCTV17农业农村,http://sagrad.org:8181/3m1080p/cctv17.m3u8$LR•IPV4•29『�
 河南卫视,http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub$LR•IPV4•29『线路5』
 河南卫视,http://120.76.248.139/live/bfgd/4200000339.m3u8$LR•IPV4•29『线路6』
 河南卫视,http://107.150.60.122/live/hawshd.m3u8$LR•IPV4•29『线路7』
-河南卫视,http://192.151.150.154/live/hawshd.m3u8$LR•IPV4•29『线路8』
+河南卫视,http://198.204.228.26/live/hawshd.m3u8$LR•IPV4•29『线路8』
 河南卫视,http://by4.nty.tv189.cn/live/tm-dxhenanws-4000k.m3u8$LR•IPV4•29『线路9』
 湖北卫视,http://bobohome.ignorelist.com:20247/migu?id=947472496$LR•IPV4•29『线路1』
 湖北卫视,http://xch819.cn:7788/947472496$LR•IPV4•29『线路2』
@@ -615,4 +625,4 @@ TVB星河3,http://php.jdshipin.com/TVOD/iptv.php?id=xinghe$LR•IPV4•29『线�
 江西少儿,http://198.204.228.26/live/jxtv6.m3u8$LR•IPV4•29『线路3』
 深圳少儿,http://nn.7x9d.cn/深圳最新.php?id=szse$LR•IPV4•29『线路1』
 灵鹿整合,#genre#
-20261130 01:30,https://d.kstore.dev/download/7547/20260401003530.mp4
+20261130 07:49,https://d.kstore.dev/download/7547/20260401003530.mp4
