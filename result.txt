@@ -1016,7 +1016,6 @@ TVB plus备,https://vdm6-hw.nbgdsygs.com/live/h6-2.flv$LR•IPV4•29『线路1�
 翡翠台,http://211.97.63.3:3443/hls/541/index.m3u8$LR•IPV4•29『线路5』
 翡翠台,http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•29『线路6』
 翡翠台,https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8$LR•IPV4•29『线路7』
-翡翠台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1939$LR•IPV4•29『线路8』
 无线新闻台,https://cc.123.rr.kg/163189/wxxwt$LR•IPV4•29『线路1』
 无线新闻台,https://cc.123.rr.kg/163189/wxxw$LR•IPV4•29『线路2』
 无线新闻台,https://cdn6.cc.cd/163189/wxxwt$LR•IPV4•29『线路3』
@@ -1028,8 +1027,7 @@ TVB plus备,https://vdm6-hw.nbgdsygs.com/live/h6-2.flv$LR•IPV4•29『线路1�
 凤凰香港,https://iptv.raind.fun/fengshows-hongkong.flv?live=1$LR•IPV4•29『线路4』
 凤凰香港,http://iptv.4666888.xyz/iptv2A.php?id=19$LR•IPV4•29『线路5』
 凤凰香港,https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8$LR•IPV4•29『线路6』
-凤凰香港,http://xsmt.ccwu.cc/xsmt/smt.php?id=1345$LR•IPV4•29『线路7』
-凤凰香港,http://k.061899.xyz/k.php?id=fhhk$LR•IPV4•29『线路8』
+凤凰香港,http://k.061899.xyz/k.php?id=fhhk$LR•IPV4•29『线路7』
 TVB1,https://cc.123.rr.kg/163189/tvb1$LR•IPV4•29『线路1』
 TVB1,https://cdn6.cc.cd/163189/tvb1$LR•IPV4•29『线路2』
 TVB1,http://iptv.4666888.xyz/iptv2A.php?id=25$LR•IPV4•29『线路3』
@@ -1114,10 +1112,6 @@ RTHK34,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708892.m
 RTHK35,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477553.m3u8$LR•IPV4•29『线路1』
 TVBS 歡樂台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477068.m3u8$LR•IPV4•29『线路1』
 TVBS HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477042.m3u8$LR•IPV4•29『线路1』
-翡翠台 (Back up 1),http://xsmt.ccwu.cc/xsmt/smt.php?id=2831$LR•IPV4•29『线路1』
-无线财经资讯台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1820$LR•IPV4•29『线路1』
-TVBS 歡樂台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1936$LR•IPV4•29『线路1』
-TVBS News 新聞台,http://xsmt.ccwu.cc/xsmt/smt.php?id=738$LR•IPV4•29『线路1』
 经典香港电影,http://k.061899.xyz/k.php?id=xgdy$LR•IPV4•29『线路1』
 经典香港电影,http://bobohome.ignorelist.com:20247/migu?id=625703337$LR•IPV4•29『线路2』
 经典香港电影,http://xch819.cn:7788/625703337$LR•IPV4•29『线路3』
@@ -1193,4 +1187,4 @@ TVBS News 新聞台,http://xsmt.ccwu.cc/xsmt/smt.php?id=738$LR•IPV4•29『线
 江西少儿,http://198.204.228.26/live/jxtv6.m3u8$LR•IPV4•29『线路3』
 深圳少儿,http://nn.7x9d.cn/深圳最新.php?id=szse$LR•IPV4•29『线路1』
 灵鹿整合,#genre#
-20261209 11:28,https://d.kstore.dev/download/7547/20260401003530.mp4
+20261210 04:15,https://d.kstore.dev/download/7547/20260401003530.mp4
