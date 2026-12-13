@@ -116,10 +116,8 @@ CCTV5体育,http://107.150.60.122/live/cctv5hd.m3u8$LR•IPV4•29『线路15』
 CCTV5体育,http://107.150.60.122/live/cctv5p.m3u8$LR•IPV4•29『线路16』
 CCTV5体育,http://192.151.150.154/live/cctv5hd.m3u8$LR•IPV4•29『线路17』
 CCTV5体育,http://192.151.150.154/live/cctv5p.m3u8$LR•IPV4•29『线路18』
-CCTV5体育,http://173.208.212.130:8181/720p/cctv5p.m3u8$LR•IPV4•29『线路19』
-CCTV5体育,http://sagrad.org:8181/3m1080p/cctv5.m3u8$LR•IPV4•29『线路20』
-CCTV5体育,https://iptv.raind.fun/relay/ysp-cctv5.m3u8$LR•IPV4•29『线路21』
-CCTV5体育,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8$LR•IPV4•29『线路22』
+CCTV5体育,https://iptv.raind.fun/relay/ysp-cctv5.m3u8$LR•IPV4•29『线路19』
+CCTV5体育,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8$LR•IPV4•29『线路20』
 CCTV5+体育赛事,http://bobohome.ignorelist.com:20247/migu?id=641886773$LR•IPV4•29『线路1』
 CCTV5+体育赛事,http://xch819.cn:7788/641886773$LR•IPV4•29『线路2』
 CCTV5+体育赛事,http://mg.cttv.vip/641886773$LR•IPV4•29『线路3』
@@ -200,9 +198,8 @@ CCTV9纪录,http://38.75.136.137:98/gslb/dsdqca/nmgwshd.m3u8?auth=test20251009$L
 CCTV9纪录,http://120.76.248.139/live/bfgd/4200000128.m3u8$LR•IPV4•29『线路11』
 CCTV9纪录,http://107.150.60.122/live/cctv9hd.m3u8$LR•IPV4•29『线路12』
 CCTV9纪录,http://192.151.150.154/live/cctv9hd.m3u8$LR•IPV4•29『线路13』
-CCTV9纪录,http://sagrad.org:8181/3m1080p/cctv9.m3u8$LR•IPV4•29『线路14』
-CCTV9纪录,https://iptv.raind.fun/relay/ysp-cctv9.m3u8$LR•IPV4•29『线路15』
-CCTV9纪录,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8$LR•IPV4•29『线路16』
+CCTV9纪录,https://iptv.raind.fun/relay/ysp-cctv9.m3u8$LR•IPV4•29『线路14』
+CCTV9纪录,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8$LR•IPV4•29『线路15』
 CCTV10科教,http://bobohome.ignorelist.com:20247/migu?id=624878405$LR•IPV4•29『线路1』
 CCTV10科教,http://xch819.cn:7788/624878405$LR•IPV4•29『线路2』
 CCTV10科教,http://mg.cttv.vip/624878405$LR•IPV4•29『线路3』
@@ -269,9 +266,8 @@ CCTV13新闻,http://38.75.136.137:98/gslb/dsdqca/ybwshd.m3u8?auth=test20251009$L
 CCTV13新闻,http://120.76.248.139/live/bfgd/4200000067.m3u8$LR•IPV4•29『线路12』
 CCTV13新闻,http://107.150.60.122/live/cctv13hd.m3u8$LR•IPV4•29『线路13』
 CCTV13新闻,http://192.151.150.154/live/cctv13hd.m3u8$LR•IPV4•29『线路14』
-CCTV13新闻,http://173.208.212.130:8181/1080p/cctv13.m3u8$LR•IPV4•29『线路15』
-CCTV13新闻,https://iptv.raind.fun/relay/ysp-cctv13.m3u8$LR•IPV4•29『线路16』
-CCTV13新闻,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8$LR•IPV4•29『线路17』
+CCTV13新闻,https://iptv.raind.fun/relay/ysp-cctv13.m3u8$LR•IPV4•29『线路15』
+CCTV13新闻,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8$LR•IPV4•29『线路16』
 CCTV14少儿,http://38.75.136.137:98/gslb/dsdqpub/cctv14hd.m3u8?auth=testpub$LR•IPV4•29『线路1』
 CCTV14少儿,http://120.76.248.139/live/bfgd/4200000132.m3u8$LR•IPV4•29『线路2』
 CCTV14少儿,http://107.150.60.122/live/cctv14hd.m3u8$LR•IPV4•29『线路3』
@@ -402,8 +398,9 @@ CCTV17农业农村,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/
 黑龙江卫视,http://38.75.136.137:98/gslb/dsdqpub/hljwshd.m3u8?auth=testpub$LR•IPV4•29『线路5』
 黑龙江卫视,http://120.76.248.139/live/bfgd/4200000095.m3u8$LR•IPV4•29『线路6』
 黑龙江卫视,http://107.150.60.122/live/hljwshd.m3u8$LR•IPV4•29『线路7』
-黑龙江卫视,https://iptv.raind.fun/relay/ysp-hljws.m3u8$LR•IPV4•29『线路8』
-黑龙江卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8$LR•IPV4•29『线路9』
+黑龙江卫视,http://192.151.150.154/live/hljwshd.m3u8$LR•IPV4•29『线路8』
+黑龙江卫视,https://iptv.raind.fun/relay/ysp-hljws.m3u8$LR•IPV4•29『线路9』
+黑龙江卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8$LR•IPV4•29『线路10』
 东方卫视,https://bp-resource-dfl.bestv.cn/148/3/video.m3u8$LR•IPV4•29『线路1』
 东方卫视,http://bobohome.ignorelist.com:20247/migu?id=651632648$LR•IPV4•29『线路2』
 东方卫视,http://xch819.cn:7788/651632648$LR•IPV4•29『线路3』
@@ -529,19 +526,18 @@ CCTV17农业农村,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/
 广东卫视,http://xch819.cn:7788/608831231$LR•IPV4•29『线路3』
 广东卫视,http://mg.cttv.vip/608831231$LR•IPV4•29『线路4』
 广东卫视,http://175.24.134.198:1234/608831231$LR•IPV4•29『线路5』
-广东卫视,https://my9.ltd/tv/migu/?pid=608831231$LR•IPV4•29『线路6』
-广东卫视,https://iptv.raind.fun/608831231$LR•IPV4•29『线路7』
-广东卫视,http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub$LR•IPV4•29『线路8』
-广东卫视,http://120.76.248.139/live/bfgd/4200000092.m3u8$LR•IPV4•29『线路9』
-广东卫视,http://107.150.60.122/live/gdwshd.m3u8$LR•IPV4•29『线路10』
-广东卫视,http://192.151.150.154/live/gdwshd.m3u8$LR•IPV4•29『线路11』
-广东卫视,http://198.204.228.26/live/gdwshd.m3u8$LR•IPV4•29『线路12』
-广东卫视,http://198.204.228.26/live/gdws4k.m3u8$LR•IPV4•29『线路13』
-广东卫视,http://173.208.212.130:8181/720p/gdws.m3u8$LR•IPV4•29『线路14』
-广东卫视,http://sagrad.org:8181/3m1080p/gdws.m3u8$LR•IPV4•29『线路15』
-广东卫视,https://iptv.raind.fun/relay/ysp-gdws.m3u8$LR•IPV4•29『线路16』
-广东卫视,http://by4.nty.tv189.cn/live/tm-ysgdws-4000k.m3u8$LR•IPV4•29『线路17』
-广东卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8$LR•IPV4•29『线路18』
+广东卫视,https://iptv.raind.fun/608831231$LR•IPV4•29『线路6』
+广东卫视,http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub$LR•IPV4•29『线路7』
+广东卫视,http://120.76.248.139/live/bfgd/4200000092.m3u8$LR•IPV4•29『线路8』
+广东卫视,http://107.150.60.122/live/gdwshd.m3u8$LR•IPV4•29『线路9』
+广东卫视,http://192.151.150.154/live/gdwshd.m3u8$LR•IPV4•29『线路10』
+广东卫视,http://198.204.228.26/live/gdwshd.m3u8$LR•IPV4•29『线路11』
+广东卫视,http://198.204.228.26/live/gdws4k.m3u8$LR•IPV4•29『线路12』
+广东卫视,http://173.208.212.130:8181/720p/gdws.m3u8$LR•IPV4•29『线路13』
+广东卫视,http://sagrad.org:8181/3m1080p/gdws.m3u8$LR•IPV4•29『线路14』
+广东卫视,https://iptv.raind.fun/relay/ysp-gdws.m3u8$LR•IPV4•29『线路15』
+广东卫视,http://by4.nty.tv189.cn/live/tm-ysgdws-4000k.m3u8$LR•IPV4•29『线路16』
+广东卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8$LR•IPV4•29『线路17』
 广西卫视,http://38.75.136.137:98/gslb/dsdqpub/gxwshd.m3u8?auth=testpub$LR•IPV4•29『线路1』
 广西卫视,http://38.75.136.137:98/gslb/dsdqca/gxwshd.m3u8?auth=test20251009$LR•IPV4•29『线路2』
 广西卫视,http://120.76.248.139/live/bfgd/4200000116.m3u8$LR•IPV4•29『线路3』
@@ -554,16 +550,16 @@ CCTV17农业农村,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/
 重庆卫视,http://xch819.cn:7788/738910914$LR•IPV4•29『线路2』
 重庆卫视,http://mg.cttv.vip/738910914$LR•IPV4•29『线路3』
 重庆卫视,http://175.24.134.198:1234/738910914$LR•IPV4•29『线路4』
-重庆卫视,https://iptv.raind.fun/738910914$LR•IPV4•29『线路5』
-重庆卫视,http://38.75.136.137:98/gslb/dsdqpub/cqwshd.m3u8?auth=testpub$LR•IPV4•29『线路6』
-重庆卫视,http://38.75.136.137:98/gslb/dsdqca/cqwshd.m3u8?auth=test20251009$LR•IPV4•29『线路7』
-重庆卫视,http://120.76.248.139/live/bfgd/4200000107.m3u8$LR•IPV4•29『线路8』
-重庆卫视,http://107.150.60.122/live/cqwshd.m3u8$LR•IPV4•29『线路9』
-重庆卫视,http://192.151.150.154/live/cqwshd.m3u8$LR•IPV4•29『线路10』
-重庆卫视,http://198.204.228.26/live/cqwshd.m3u8$LR•IPV4•29『线路11』
-重庆卫视,http://sagrad.org:8181/3m1080p/cqws.m3u8$LR•IPV4•29『线路12』
-重庆卫视,https://iptv.raind.fun/relay/ysp-cqws.m3u8$LR•IPV4•29『线路13』
-重庆卫视,http://by4.nty.tv189.cn/live/tm-xpcqws-4000k.m3u8$LR•IPV4•29『线路14』
+重庆卫视,https://my9.ltd/tv/migu/?pid=738910914$LR•IPV4•29『线路5』
+重庆卫视,https://iptv.raind.fun/738910914$LR•IPV4•29『线路6』
+重庆卫视,http://38.75.136.137:98/gslb/dsdqpub/cqwshd.m3u8?auth=testpub$LR•IPV4•29『线路7』
+重庆卫视,http://38.75.136.137:98/gslb/dsdqca/cqwshd.m3u8?auth=test20251009$LR•IPV4•29『线路8』
+重庆卫视,http://120.76.248.139/live/bfgd/4200000107.m3u8$LR•IPV4•29『线路9』
+重庆卫视,http://107.150.60.122/live/cqwshd.m3u8$LR•IPV4•29『线路10』
+重庆卫视,http://192.151.150.154/live/cqwshd.m3u8$LR•IPV4•29『线路11』
+重庆卫视,http://198.204.228.26/live/cqwshd.m3u8$LR•IPV4•29『线路12』
+重庆卫视,http://sagrad.org:8181/3m1080p/cqws.m3u8$LR•IPV4•29『线路13』
+重庆卫视,https://iptv.raind.fun/relay/ysp-cqws.m3u8$LR•IPV4•29『线路14』
 重庆卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8$LR•IPV4•29『线路15』
 四川卫视,http://38.75.136.137:98/gslb/dsdqpub/scwshd.m3u8?auth=testpub$LR•IPV4•29『线路1』
 四川卫视,http://120.76.248.139/live/bfgd/4200000103.m3u8$LR•IPV4•29『线路2』
@@ -665,8 +661,7 @@ TVB plus备,https://vdm6-hw.nbgdsygs.com/live/h6-2.flv$LR•IPV4•29『线路1�
 凤凰香港,https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8$LR•IPV4•29『线路5』
 TVB1,https://cdn6.cc.cd/163189/tvb1$LR•IPV4•29『线路1』
 TVB1,http://iptv.4666888.xyz/iptv2A.php?id=25$LR•IPV4•29『线路2』
-TVB1,https://hrtv.118138.xyz/hr/VFZCMQ.m3u8$LR•IPV4•29『线路3』
-TVB1,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709426.m3u8$LR•IPV4•29『线路4』
+TVB1,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709426.m3u8$LR•IPV4•29『线路3』
 TVBJ1,https://cdn6.cc.cd/163189/j1$LR•IPV4•29『线路1』
 TVBJ1,http://iptv.4666888.xyz/iptv2A.php?id=26$LR•IPV4•29『线路2』
 TVBJ1,https://bcovlive-a.akamaihd.net/e360e3f9895c4fae99b133ec8dc20f01/us-west-2/5324042807001/4a3bca5b047b4564b18bb12dfa26ba62/playlist_ssaiM.m3u8$LR•IPV4•29『线路3』
@@ -708,21 +703,18 @@ TVBS新闻,https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8$L
 香港34台,https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/stream02/streamPlaylist.m3u8$LR•IPV4•29『线路1』
 香港35台,https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/stream02/streamPlaylist.m3u8$LR•IPV4•29『线路1』
 TVB星河3,http://php.jdshipin.com/TVOD/iptv.php?id=xinghe$LR•IPV4•29『线路1』
-TVB新闻台,https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8$LR•IPV4•29『线路1』
+TVB无线新闻,https://hrtv.118138.xyz/hr/VFZC5peg57q_5paw6Ze7.m3u8$LR•IPV4•29『线路1』
 RTHK 32,https://hrtv.118138.xyz/hr/UlRISyAzMg.m3u8$LR•IPV4•29『线路1』
 TVB J2,https://hrtv.118138.xyz/hr/VFZCIEoy.m3u8$LR•IPV4•29『线路1』
 明珠台,https://hrtv.118138.xyz/hr/5piO54-g5Y-w.m3u8$LR•IPV4•29『线路1』
 TVB 功夫粤,https://hrtv.118138.xyz/hr/VFZCIOWKn-Wkq-eypA.m3u8$LR•IPV4•29『线路1』
-TVB 华语剧,https://hrtv.118138.xyz/hr/VFZCIOWNjuivreWJpw.m3u8$LR•IPV4•29『线路1』
 TVB 奖门人,https://hrtv.118138.xyz/hr/VFZCIOWllumXqOS6ug.m3u8$LR•IPV4•29『线路1』
-TVB 星河粤,https://hrtv.118138.xyz/hr/VFZCIOaYn-ays-eypA.m3u8$LR•IPV4•29『线路1』
 TVB剧场,https://hrtv.118138.xyz/hr/VFZC5Ymn5Zy6.m3u8$LR•IPV4•29『线路1』
 TVB娱乐新闻,https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8$LR•IPV4•29『线路1』
 TVB少儿,https://hrtv.118138.xyz/hr/VFZC5bCR5YS_.m3u8$LR•IPV4•29『线路1』
-TVB戏曲,https://hrtv.118138.xyz/hr/VFZC5oiP5puy.m3u8$LR•IPV4•29『线路1』
 TVB亚洲剧集,https://hrtv.118138.xyz/hr/VFZC5Lqa5rSy5Ymn6ZuG.m3u8$LR•IPV4•29『线路1』
 TVB剧集台,https://hrtv.118138.xyz/hr/VFZC5Ymn6ZuG5Y-w.m3u8$LR•IPV4•29『线路1』
-TVB经典台,https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8$LR•IPV4•29『线路1』
+TVBS,https://hrtv.118138.xyz/hr/VFZCUw.m3u8$LR•IPV4•29『线路1』
 TVBS欢乐,https://hrtv.118138.xyz/hr/VFZCU-asouS5kA.m3u8$LR•IPV4•29『线路1』
 TVBS精彩,https://hrtv.118138.xyz/hr/VFZCU-eyvuW9qQ.m3u8$LR•IPV4•29『线路1』
 TVB翡翠台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476929.m3u8$LR•IPV4•29『线路1』
@@ -790,4 +782,4 @@ TVBS HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477042.
 江西少儿,http://198.204.228.26/live/jxtv6.m3u8$LR•IPV4•29『线路3』
 深圳少儿,http://nn.7x9d.cn/深圳最新.php?id=szse$LR•IPV4•29『线路1』
 灵鹿整合,#genre#
-20261213 13:51,https://d.kstore.dev/download/7547/20260401003530.mp4
+20261214 05:05,https://d.kstore.dev/download/7547/20260401003530.mp4
