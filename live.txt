@@ -219,7 +219,7 @@ CCTV13新闻,http://38.75.136.137:98/gslb/dsdqca/ybwshd.m3u8?auth=test20251009$L
 CCTV13新闻,http://120.76.248.139/live/bfgd/4200000067.m3u8$LR•IPV4•29『线路10』
 CCTV13新闻,http://107.150.60.122/live/cctv13hd.m3u8$LR•IPV4•29『线路11』
 CCTV13新闻,http://192.151.150.154/live/cctv13hd.m3u8$LR•IPV4•29『线路12』
-CCTV13新闻,http://173.208.212.130:8181/1080p/cctv13.m3u8$LR•IPV4•29『线路13』
+CCTV13新闻,http://173.208.212.130:8181/720p/cctv13.m3u8$LR•IPV4•29『线路13』
 CCTV13新闻,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8$LR•IPV4•29『线路14』
 CCTV14少儿,http://38.75.136.137:98/gslb/dsdqpub/cctv14hd.m3u8?auth=testpub$LR•IPV4•29『线路1』
 CCTV14少儿,http://120.76.248.139/live/bfgd/4200000132.m3u8$LR•IPV4•29『线路2』
@@ -287,8 +287,7 @@ CCTV17农业农村,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/
 河北卫视,http://175.24.134.198:1234/962042070$LR•IPV4•29『线路3』
 河北卫视,http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub$LR•IPV4•29『线路4』
 河北卫视,http://120.76.248.139/live/bfgd/4200000108.m3u8$LR•IPV4•29『线路5』
-河北卫视,http://107.150.60.122/live/hewshd.m3u8$LR•IPV4•29『线路6』
-河北卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8$LR•IPV4•29『线路7』
+河北卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8$LR•IPV4•29『线路6』
 山西卫视,http://38.75.136.137:98/gslb/dsdqpub/sxwshd.m3u8?auth=testpub$LR•IPV4•29『线路1』
 山西卫视,http://120.76.248.139/live/bfgd/4200000109.m3u8$LR•IPV4•29『线路2』
 山西卫视,http://107.150.60.122/live/sxwshd.m3u8$LR•IPV4•29『线路3』
@@ -321,8 +320,9 @@ CCTV17农业农村,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/
 吉林卫视,http://38.75.136.137:98/gslb/dsdqpub/jlwshd.m3u8?auth=testpub$LR•IPV4•29『线路4』
 吉林卫视,http://120.76.248.139/live/bfgd/4200000097.m3u8$LR•IPV4•29『线路5』
 吉林卫视,http://107.150.60.122/live/jlwshd.m3u8$LR•IPV4•29『线路6』
-吉林卫视,http://by4.nty.tv189.cn/live/tm-ysjlws-4000k.m3u8$LR•IPV4•29『线路7』
-吉林卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8$LR•IPV4•29『线路8』
+吉林卫视,http://198.204.228.26/live/jlwshd.m3u8$LR•IPV4•29『线路7』
+吉林卫视,http://by4.nty.tv189.cn/live/tm-ysjlws-4000k.m3u8$LR•IPV4•29『线路8』
+吉林卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8$LR•IPV4•29『线路9』
 黑龙江卫视,http://bobohome.ignorelist.com:20247/migu?id=738906901$LR•IPV4•29『线路1』
 黑龙江卫视,http://xch819.cn:7788/738906901$LR•IPV4•29『线路2』
 黑龙江卫视,http://175.24.134.198:1234/738906901$LR•IPV4•29『线路3』
@@ -404,10 +404,8 @@ CCTV17农业农村,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/
 河南卫视,http://175.24.134.198:1234/790187291$LR•IPV4•29『线路3』
 河南卫视,http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub$LR•IPV4•29『线路4』
 河南卫视,http://120.76.248.139/live/bfgd/4200000339.m3u8$LR•IPV4•29『线路5』
-河南卫视,http://107.150.60.122/live/hawshd.m3u8$LR•IPV4•29『线路6』
-河南卫视,http://sagrad.org:8181/3m1080p/haws.m3u8$LR•IPV4•29『线路7』
-河南卫视,http://by4.nty.tv189.cn/live/tm-dxhenanws-4000k.m3u8$LR•IPV4•29『线路8』
-河南卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8$LR•IPV4•29『线路9』
+河南卫视,http://by4.nty.tv189.cn/live/tm-dxhenanws-4000k.m3u8$LR•IPV4•29『线路6』
+河南卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8$LR•IPV4•29『线路7』
 湖北卫视,http://bobohome.ignorelist.com:20247/migu?id=947472496$LR•IPV4•29『线路1』
 湖北卫视,http://xch819.cn:7788/947472496$LR•IPV4•29『线路2』
 湖北卫视,http://175.24.134.198:1234/947472496$LR•IPV4•29『线路3』
@@ -671,4 +669,4 @@ TVBS HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477042.
 江西少儿,http://198.204.228.26/live/jxtv6.m3u8$LR•IPV4•29『线路3』
 深圳少儿,http://nn.7x9d.cn/深圳最新.php?id=szse$LR•IPV4•29『线路1』
 灵鹿整合,#genre#
-20261221 05:16,https://d.kstore.dev/download/7547/20260401003530.mp4
+20261221 12:45,https://d.kstore.dev/download/7547/20260401003530.mp4
